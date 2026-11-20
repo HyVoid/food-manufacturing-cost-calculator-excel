@@ -31,6 +31,14 @@ Choose the format that fits your current production stage. The free web calculat
 | **Unpredictable break-even volume when scaling batches** (*Batch Production & Break-Even Analysis*) | Scaling from small test batches to commercial runs changes setup times, labor efficiency, and per-unit fixed overhead absorption. | Models how batch size fluctuations and factory capacity utilization change your **Unit Economics and Monthly Break-Even Point**. |
 | **Unable to tell why production costs spiked last month** (*Raw Material Inflation & Yield Loss Tracker*) | When month-end profit shrinks, owners cannot tell if the culprit was ingredient price hikes, spoiled batches, packaging scrap, or overtime pay. | Separates cost drivers into **Raw Materials, Packaging Waste, Direct Labor, and Factory Overhead** so you spot the exact leak in under a minute. |
 
+## Spreadsheet Preview
+
+Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+
+**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1KBjrayNC6CMx3_yJPp241IFD3kGqQRAT/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+
 ---
 
 ## 1-Minute Quick Start Tutorial: How to Calculate Food Manufacturing Costs in Excel
