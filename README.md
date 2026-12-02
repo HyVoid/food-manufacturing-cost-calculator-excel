@@ -1,8 +1,9 @@
 
 
 # Food Manufacturing Cost Calculator & Recipe Costing Excel Template (COGS, Overhead & SKU Unit Economics Spreadsheet)
+<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/7c868290-2a14-4350-94fc-73ec9446a83f" />
 
-<img width="2880" height="1228" alt="image" src="https://github.com/user-attachments/assets/e7850dba-7582-448d-9dbd-eeabcbf362e6" />
+
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Microsoft%20Excel-success)
